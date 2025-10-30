@@ -1,0 +1,2 @@
+from sklearn.ensemble import RandomForestClassifier
+clf = RandomForestClassifier(class_weight='balanced', random_state=42)
